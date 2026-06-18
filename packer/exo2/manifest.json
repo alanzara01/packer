@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "name": "ubuntu-focal",
+      "builder_type": "docker",
+      "build_time": 1781770031,
+      "files": null,
+      "artifact_id": "sha256:362b90d05a9772168d9e3a55e86170e90fce2877eb65e7724e234c11cf7a1e57",
+      "packer_run_uuid": "ba545491-6837-b365-6bb8-b056fb7bfe91",
+      "custom_data": null
+    }
+  ],
+  "last_run_uuid": "ba545491-6837-b365-6bb8-b056fb7bfe91"
+}
